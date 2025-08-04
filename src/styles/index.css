@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../assets/fonts/Inter-VariableFont_opsz,wght.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../assets/fonts/Montserrat-VariableFont_wght.ttf') format('truetype');
+}
+
+@theme {
+    /* Font */
+    --font-montserrat: Montserrat, sans-serif;
+    --font-inter: Inter, sans-serif;
+
+    /* Container Size */
+    --breakpoint-xs: 36rem;
+    --breakpoint-3xl: 98rem;
+
+    /* Custom Colors */
+    --color-steel-blue: #437AAF;
+    --color-white-smoke: #F5F5F5;
+    --color-dark-red: #AA0000;
+    --color-eerie-black: #1E1E1E;
+    --color-dark-silver: #4F4C4D;
+    --color-spanish-gray: #999999;
+    --color-licorice: #141414;
+    --color-raisin-black: #231F20;
+    --color-gainsboro: #D7DBDE;
+    --color-snow: #F9F6F7;
+    --color-salem-green: #15682B;
+    --color-green-pantone: #16A34A;
+    --color-princeton-orange: #F07800;
+    --color-selective-yellow: #FFB700;
+    --color-deep-saffron: #FFAD3B;
+    --color-blue-jeans: #3B82F6;
+    --color-true-blue: #0C6DC7;
+    --color-picton-blue: #58A3EA;
+    --color-pale-blue: #99C8F4;
+    --color-light-sky-blue: #BBDEFF;
+    --color-azureish-white: #D3E6F8;
+    --color-blueberry: #5465FF;
+    --color-dark-midnight-blue: #003882;
+    --color-shadow-blue: #667085;
+    --color-black: #000000;
+    --color-charcoal-green: #202831;
+
+    /* Shadow */
+    --shadow-header: 0px 1px 6px 0px #00000026;
+    --shadow-sidebar: 1px 0px 5px 0px #00000026;
+}
+
+@layer utilities {
+    .funnel-clickable path {
+        cursor: pointer;
+    }
+}
+
+body {
+    font-family: var(--font-montserrat), sans-serif;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+
+.scrollbar-hide {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+}
+
+.recharts-surface {
+    overflow: visible !important;
+}
